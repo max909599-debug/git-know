@@ -1,1 +1,1 @@
-make the profile better by adding bold characters
+this page contains user profile information
